@@ -1,6 +1,7 @@
 ### Install Chrome Extension
 1. Download file zip dari relase di github
 1. Extrak zip
+1. Masuk ke direktori extension
 1. Copy file **config.js.example** menjadi **config.js**
 1. Isi **tahun_anggaran** misal **2021**
 1. Isi **sipd_url** misal **https://magetankab.sipd.kemendagri.go.id/**
