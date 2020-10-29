@@ -10,6 +10,8 @@
 1. Klik tombol **Load unpacked** pilih folder hasil extrak file zip
 1. Jika berhasil maka akan muncul extension baru dengan nama **sipd.kemendagri.go.id tools**
 
+**Video Install dan Penggunaan Extension:** [https://www.youtube.com/watch?v=VnySS0RE6zc](https://www.youtube.com/watch?v=VnySS0RE6zc)
+
 ### Configurasi Aplikasi
 1. Copy file **config.js.example** menjadi **config.js**
 1. Isi **tahun_anggaran** misal **2021**
@@ -28,3 +30,5 @@
 1. Pilih **Jenis Standar Harga** misalkan SSH
 1. Pada field **Cari Komponen dengan ID Standar Harga** silahkan masukan ID Standar Harga yang bisa dicari lewat halaman referensi **Referensi > Standar Harga > SSH** atau tinggal KLIK link di tulisan **ID Standar Harga**
 1. Pada halaman referensi SSH akan muncul tombol **Tampilkan ID Standar Harga** untuk menampilkan ID dari SSH yang muncul
+
+**Video Penggunaan Fitur Cari Komponen:** [https://www.youtube.com/watch?v=ixiwcs7xz8g](https://www.youtube.com/watch?v=ixiwcs7xz8g)
