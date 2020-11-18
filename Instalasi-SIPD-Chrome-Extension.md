@@ -1,7 +1,7 @@
-# 1. Prerequisite
+## 1. Prerequisite
 Google Chrome Version Terbaru
 
-# 2. Instalasi
+## 2. Instalasi
 
 1. Download file zip dari relase di github
 1. Extrak zip
@@ -14,3 +14,5 @@ Google Chrome Version Terbaru
 1. Aktifkan Developer Mode melalui tombol yang berada di pojok kanan atas.
 1. Klik tombol Load unpacked pilih folder hasil extrak file zip
 1. Jika berhasil maka akan muncul extension baru dengan nama sipd.kemendagri.go.id tools
+
+Video Install dan Penggunaan Extension: https://www.youtube.com/watch?v=VnySS0RE6zc
